@@ -1,0 +1,98 @@
+
+[
+    {
+        "title": "Submit expense report",
+        "description": "Complete Q3 expense report and upload to the finance portal",
+        "category": "Work",
+        "priority_score": 90,
+        "deadline": "2025-08-15",
+        "status": "pending"
+    },
+    {
+        "title": "Plan weekend trip",
+        "description": "Book train tickets and find hotel options for the beach getaway",
+        "category": "Personal",
+        "priority_score": 40,
+        "deadline": "2025-08-20",
+        "status": "pending"
+    },
+    {
+        "title": "Prepare investor presentation",
+        "description": "Draft slides with updated sales data and projections",
+        "category": "Work",
+        "priority_score": 10,
+        "deadline": "2025-08-14",
+        "status": "in_progress"
+    },
+    {
+        "title": "Renew gym membership",
+        "description": "Extend annual subscription before current plan expires",
+        "category": "Health",
+        "priority_score": 50,
+        "deadline": "2025-08-18",
+        "status": "pending"
+    },
+    {
+        "title": "Order office supplies",
+        "description": "Purchase printer ink, notebooks, and pens",
+        "category": "Work",
+        "priority_score": 60,
+        "deadline": "2025-08-16",
+        "status": "pending"
+    }
+]
+
+[
+    {
+        "content": "John asked for the quarterly sales chart by Thursday morning",
+        "source": "email",
+        "processed_insights": "high"
+    },
+    {
+        "content": "Reminder: Submit application for tech conference before early bird ends on Monday",
+        "source": "calendar",
+        "processed_insights": "medium"
+    },
+    {
+        "content": "Don't forget to schedule annual car maintenance this month",
+        "source": "notes",
+        "processed_insights": "low"
+    },
+    {
+        "content": "Marketing team meeting rescheduled to Friday — prepare updated campaign plan",
+        "source": "slack",
+        "processed_insights": "high"
+    },
+    {
+        "content": "Call plumber to fix the kitchen sink leak before the weekend",
+        "source": "sms",
+        "processed_insights": "medium"
+    }
+]
+
+[
+    {
+        "tag": "Work",
+        "category": "Work"
+    },
+    {
+        "tag": "Personal",
+        "category": "Personal"
+    },
+    {
+        "tag": "Finance",
+        "category": "Finance"
+    },
+    {
+        "tag": "Maintenance",
+        "category": "Maintenance"
+    },
+    {
+        "tag": "Health",
+        "category": "Health"
+    },
+    {
+        "tag": "Others",
+        "category": "Other"
+    }
+]
