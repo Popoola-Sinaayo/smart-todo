@@ -1,0 +1,26 @@
+[
+    {
+        "tag": "Work",
+        "category": "Work"
+    },
+    {
+        "tag": "Personal",
+        "category": "Personal"
+    },
+    {
+        "tag": "Finance",
+        "category": "Finance"
+    },
+    {
+        "tag": "Maintenance",
+        "category": "Maintenance"
+    },
+    {
+        "tag": "Health",
+        "category": "Health"
+    },
+    {
+        "tag": "Others",
+        "category": "Other"
+    }
+]
